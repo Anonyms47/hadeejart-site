@@ -269,6 +269,7 @@ const UI_STRINGS = {
     lightbox_alt: 'Aperçu produit',
 
     footer_tagline: 'Portez votre histoire',
+    footer_credit: 'Réalisé par Drifty',
     footer_about: 'Hadeej’Art conçoit des pièces wax authentiques, pensées et confectionnées avec soin, pour raconter une histoire à chaque tenue.',
     footer_nav_title: 'Navigation', footer_home_link: 'Accueil',
     footer_shop_universe_title: 'Univers boutique',
@@ -659,6 +660,7 @@ const UI_STRINGS = {
     lightbox_alt: 'Product preview',
 
     footer_tagline: 'Wear your story',
+    footer_credit: 'Made by Drifty',
     footer_about: 'Hadeej’Art designs authentic wax pieces, thoughtfully crafted, so every outfit tells a story.',
     footer_nav_title: 'Navigation', footer_home_link: 'Home',
     footer_shop_universe_title: 'Shop universe',
@@ -1049,6 +1051,7 @@ const UI_STRINGS = {
     lightbox_alt: 'Nataal marsandiis',
 
     footer_tagline: 'Solu sa taariix',
+    footer_credit: 'Réalisé par Drifty',
     footer_about: 'Hadeej’Art dafay defar yëf wax yu dëggu, defar ko bu baax, ngir benn taariix féeñ ci nataal bu nekk.',
     footer_nav_title: 'Navigasiyoŋ', footer_home_link: 'Xët wu njëkk',
     footer_shop_universe_title: 'Àddina bitik bi',
