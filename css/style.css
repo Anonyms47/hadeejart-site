@@ -2345,3 +2345,6 @@ fieldset.opt legend{ font:700 14px var(--font-body); padding:0; margin-bottom:8p
 
 /* Note du client visible dans le panier */
 .cart-note-line{ margin:4px 0 0; font-size:12.5px; line-height:1.4; font-style:italic; color:#8b6a2b; overflow-wrap:anywhere; }
+
+/* Signature de réalisation, discrète, sous la ligne de copyright */
+.mf-credit{ display:block; margin-top:4px; font-size:12px; letter-spacing:.04em; opacity:.7; }
